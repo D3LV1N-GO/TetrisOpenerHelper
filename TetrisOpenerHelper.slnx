@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TetrisOpenerHelper.vcxproj" Id="70f36518-dc98-4ed2-b20b-8682fc052b68" />
+</Solution>

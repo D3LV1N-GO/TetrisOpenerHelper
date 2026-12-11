@@ -1,0 +1,9 @@
+#pragma once
+#include <SFML/Graphics.hpp>
+#include "config.hpp"
+#include "kicktable.hpp"
+#include "tetromino.hpp"
+#include "board.hpp"
+#include "settings.hpp"
+#include "opener.hpp"
+#include "game.hpp"
